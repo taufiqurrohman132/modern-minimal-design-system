@@ -351,9 +351,17 @@ const dashboard = () => {
     </div>
     <p class="text-2xl font-extrabold mt-2">Rp1.250.000 <span class="text-xs font-semibold text-ink/40">left of Rp4.000.000</span></p>
     <div class="flex items-end gap-[3px] h-8 mt-4">${ticks}</div>
-    <div class="grid grid-cols-2 gap-2 mt-4">
-      <div class="rounded-2xl bg-brand-50 p-3"><p class="text-[11px] font-semibold text-ink/55">Safe to spend / day</p><p class="font-extrabold text-brand mt-0.5">Rp52.000</p></div>
-      <div class="rounded-2xl bg-warn/10 p-3"><p class="text-[11px] font-semibold text-ink/55">Needs attention</p><p class="font-extrabold text-warn mt-0.5">Transportasi</p></div>
+       <div class="mt-4 rounded-2xl bg-canvas divide-y divide-ink/5">
+      <div class="flex items-center gap-3 px-3 py-3">
+        <span class="w-8 h-8 rounded-xl bg-brand-50 text-brand grid place-items-center shrink-0">${I('wallet', 'w-4 h-4')}</span>
+        <span class="flex-1 text-xs font-semibold text-ink/60">Safe to spend / day</span>
+        <span class="text-sm font-extrabold text-brand whitespace-nowrap">Rp52.000</span>
+      </div>
+      <div class="flex items-center gap-3 px-3 py-3">
+        <span class="w-8 h-8 rounded-xl bg-warn/10 text-warn grid place-items-center shrink-0">${I('alert-triangle', 'w-4 h-4')}</span>
+        <span class="flex-1 text-xs font-semibold text-ink/60">Needs attention</span>
+        <span class="text-sm font-extrabold text-warn whitespace-nowrap">Transportasi</span>
+      </div>
     </div>
   </section>
 
