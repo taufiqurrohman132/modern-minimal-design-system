@@ -48,7 +48,7 @@
 
 <header class="max-w-[1600px] mx-auto px-6 md:px-10 pt-10 pb-6 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
   <div class="flex flex-col gap-2 max-w-xl">
-    <p class="text-xs font-bold tracking-[.18em] uppercase text-brand">Monic · Redesign 2.0</p>
+    <p class="text-xs font-bold tracking-[.18em] uppercase text-brand">Monic · Redesign 2.1</p>
     <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">Personal finance, rebuilt in cobalt.</h1>
     <p class="text-sm leading-relaxed text-ink/60 text-pretty">Versi 2.1, disesuaikan untuk pencatatan manual: budget per kategori dengan periode gajian, transfer & sesuaikan saldo, input transaksi cepat, tambah akun satu layar, kunci aplikasi, dan backup. Angka konsisten di semua layar.</p>
   </div>
@@ -212,7 +212,7 @@ const dashboard = () => {
       <path d="M0 38 L30 34 L60 36 L90 28 L120 30 L150 22 L180 25 L210 16 L240 19 L270 10 L300 7" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"/>
     </svg>
     <div class="grid grid-cols-2 gap-2 mt-3">
-      <div class="rounded-2xl bg-white/12 bg-white/10 p-3">
+      <div class="rounded-2xl bg-white/10 p-3">
         <p class="text-[11px] text-white/75 flex items-center gap-1">${I('arrow-down-left', 'w-3.5 h-3.5')}Income</p>
         <p class="font-bold mt-1">Rp8.000.000</p>
       </div>
@@ -227,7 +227,7 @@ const dashboard = () => {
     ${[['target', 'Budget'], ['arrow-left-right', 'Transfer'], ['scale', 'Adjust balance'], ['shapes', 'Categories']].map(([ic, t]) => `
       <button class="flex flex-col items-center gap-2">
         <span class="w-14 h-14 rounded-[20px] bg-white soft grid place-items-center text-brand">${I(ic, 'w-[22px] h-[22px]')}</span>
-        <span class="text-[11px] font-semibold text-ink/70">${t}</span>
+        <span class="text-[11px] font-semibold text-ink/70 text-center leading-tight">${t}</span>
       </button>`).join('')}
   </div>
 
@@ -336,7 +336,7 @@ const transactions = () => `
   </div>
   <div class="flex gap-2 px-5">
     <label class="flex-1 h-12 rounded-2xl bg-white soft flex items-center gap-3 px-4 text-ink/40">${I('search', 'w-[18px] h-[18px]')}<span class="sr-only">Search</span><input class="flex-1 bg-transparent text-sm outline-none placeholder:text-ink/35" placeholder="Search transactions" /></label>
-    ${`<button aria-label="Filter" class="w-12 h-12 rounded-2xl bg-brand text-white grid place-items-center">${I('sliders-horizontal', 'w-[18px] h-[18px]')}</button>`}
+    <button aria-label="Filter" class="w-12 h-12 rounded-2xl bg-brand text-white grid place-items-center shrink-0">${I('sliders-horizontal', 'w-[18px] h-[18px]')}</button>
   </div>
   <div class="flex gap-2 px-5 mt-4 overflow-x-auto no-scrollbar">${chip('All', true)}${chip('Makanan & Minuman')}${chip('Transportasi')}${chip('Hiburan')}</div>
 
@@ -513,7 +513,7 @@ const transferScreen = () => `
   <div class="px-5 mt-5 flex flex-col gap-3">
     ${field('Admin fee (optional)', 'Rp1.000', { icon: 'receipt', right: '<span class="text-[11px] font-semibold text-ink/40">Counted as expense</span>' })}
     ${field('Date', 'Today · 07:30', { icon: 'calendar' })}
-    ${infoNote('Transfers are not counted as income or expense, so your statistics and budget stay accurate.', 'check-circle-2')}
+    ${infoNote('Transfers are not counted as income or expense, so your statistics and budget stay accurate.', 'circle-check')}
   </div>`;
 
 const adjustBalance = () => `
@@ -598,7 +598,7 @@ const accountDetail = () => `
     <button class="h-12 rounded-2xl bg-white soft text-[13px] font-bold flex items-center justify-center gap-1.5">${I('arrow-left-right', 'w-4 h-4')}Transfer</button>
     <button class="h-12 rounded-2xl bg-white soft text-[13px] font-bold flex items-center justify-center gap-1.5">${I('scale', 'w-4 h-4')}Adjust</button>
   </div>
-  <p class="px-5 mt-2 text-[11px] text-ink/45 flex items-center gap-1.5">${I('check-circle-2', 'w-3.5 h-3.5 text-pos')}Last matched with bank app · 28 Dec</p>
+  <p class="px-5 mt-2 text-[11px] text-ink/45 flex items-center gap-1.5">${I('circle-check', 'w-3.5 h-3.5 text-pos')}Last matched with bank app · 28 Dec</p>
   ${sectionHead("This month's cash flow")}
   <section class="mx-5 bg-white rounded-[24px] soft p-5">
     <div class="grid grid-cols-2 gap-4">
@@ -953,7 +953,7 @@ const settings = () => `
     rowLink('share-2', 'Share app', 'Invite friends to use Monic', I('external-link', 'w-4 h-4 text-ink/30')),
     rowLink('shield-check', 'Privacy policy'),
   ])}</div>
-  <p class="text-center text-xs text-ink/40 mt-6">Monic · Version 1.0.3</p>`;
+  <p class="text-center text-xs text-ink/40 mt-6">Monic · Version 2.1.0</p>`;
 
 /* ---------- LAYOUT ---------- */
 
