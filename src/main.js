@@ -1,91 +1,91 @@
-
-import { createIcons } from 'lucide';
-import { default as AlertTriangleIcon } from 'lucide/dist/esm/icons/alert-triangle.mjs';
-import { default as ArrowDownLeftIcon } from 'lucide/dist/esm/icons/arrow-down-left.mjs';
-import { default as ArrowLeftIcon } from 'lucide/dist/esm/icons/arrow-left.mjs';
-import { default as ArrowLeftRightIcon } from 'lucide/dist/esm/icons/arrow-left-right.mjs';
-import { default as ArrowRightIcon } from 'lucide/dist/esm/icons/arrow-right.mjs';
-import { default as ArrowUpDownIcon } from 'lucide/dist/esm/icons/arrow-up-down.mjs';
-import { default as ArrowUpRightIcon } from 'lucide/dist/esm/icons/arrow-up-right.mjs';
-import { default as BanknoteIcon } from 'lucide/dist/esm/icons/banknote.mjs';
-import { default as BatteryFullIcon } from 'lucide/dist/esm/icons/battery-full.mjs';
-import { default as BellIcon } from 'lucide/dist/esm/icons/bell.mjs';
-import { default as BikeIcon } from 'lucide/dist/esm/icons/bike.mjs';
-import { default as BriefcaseIcon } from 'lucide/dist/esm/icons/briefcase.mjs';
-import { default as CalculatorIcon } from 'lucide/dist/esm/icons/calculator.mjs';
-import { default as CalendarIcon } from 'lucide/dist/esm/icons/calendar.mjs';
-import { default as CalendarClockIcon } from 'lucide/dist/esm/icons/calendar-clock.mjs';
-import { default as CalendarDaysIcon } from 'lucide/dist/esm/icons/calendar-days.mjs';
-import { default as CalendarRangeIcon } from 'lucide/dist/esm/icons/calendar-range.mjs';
-import { default as CarIcon } from 'lucide/dist/esm/icons/car.mjs';
-import { default as CheckIcon } from 'lucide/dist/esm/icons/check.mjs';
-import { default as ChevronDownIcon } from 'lucide/dist/esm/icons/chevron-down.mjs';
-import { default as ChevronLeftIcon } from 'lucide/dist/esm/icons/chevron-left.mjs';
-import { default as ChevronRightIcon } from 'lucide/dist/esm/icons/chevron-right.mjs';
-import { default as ChevronUpIcon } from 'lucide/dist/esm/icons/chevron-up.mjs';
-import { default as CircleCheckIcon } from 'lucide/dist/esm/icons/circle-check.mjs';
-import { default as CircleDashedIcon } from 'lucide/dist/esm/icons/circle-dashed.mjs';
-import { default as CloudUploadIcon } from 'lucide/dist/esm/icons/cloud-upload.mjs';
-import { default as CoffeeIcon } from 'lucide/dist/esm/icons/coffee.mjs';
-import { default as CoinsIcon } from 'lucide/dist/esm/icons/coins.mjs';
-import { default as CopyIcon } from 'lucide/dist/esm/icons/copy.mjs';
-import { default as CreditCardIcon } from 'lucide/dist/esm/icons/credit-card.mjs';
-import { default as DeleteIcon } from 'lucide/dist/esm/icons/delete.mjs';
-import { default as ExternalLinkIcon } from 'lucide/dist/esm/icons/external-link.mjs';
-import { default as EyeIcon } from 'lucide/dist/esm/icons/eye.mjs';
-import { default as EyeOffIcon } from 'lucide/dist/esm/icons/eye-off.mjs';
-import { default as FileDownIcon } from 'lucide/dist/esm/icons/file-down.mjs';
-import { default as FileTextIcon } from 'lucide/dist/esm/icons/file-text.mjs';
-import { default as FilmIcon } from 'lucide/dist/esm/icons/film.mjs';
-import { default as FolderInputIcon } from 'lucide/dist/esm/icons/folder-input.mjs';
-import { default as FuelIcon } from 'lucide/dist/esm/icons/fuel.mjs';
-import { default as GiftIcon } from 'lucide/dist/esm/icons/gift.mjs';
-import { default as GlobeIcon } from 'lucide/dist/esm/icons/globe.mjs';
-import { default as GraduationCapIcon } from 'lucide/dist/esm/icons/graduation-cap.mjs';
-import { default as HeartPulseIcon } from 'lucide/dist/esm/icons/heart-pulse.mjs';
-import { default as HelpCircleIcon } from 'lucide/dist/esm/icons/help-circle.mjs';
-import { default as HistoryIcon } from 'lucide/dist/esm/icons/history.mjs';
-import { default as HomeIcon } from 'lucide/dist/esm/icons/home.mjs';
-import { default as InfoIcon } from 'lucide/dist/esm/icons/info.mjs';
-import { default as LandmarkIcon } from 'lucide/dist/esm/icons/landmark.mjs';
-import { default as LaptopIcon } from 'lucide/dist/esm/icons/laptop.mjs';
-import { default as LineChartIcon } from 'lucide/dist/esm/icons/line-chart.mjs';
-import { default as LockIcon } from 'lucide/dist/esm/icons/lock.mjs';
-import { default as MoreVerticalIcon } from 'lucide/dist/esm/icons/more-vertical.mjs';
-import { default as MoveIcon } from 'lucide/dist/esm/icons/move.mjs';
-import { default as PaletteIcon } from 'lucide/dist/esm/icons/palette.mjs';
-import { default as PencilIcon } from 'lucide/dist/esm/icons/pencil.mjs';
-import { default as PencilLineIcon } from 'lucide/dist/esm/icons/pencil-line.mjs';
-import { default as PieChartIcon } from 'lucide/dist/esm/icons/pie-chart.mjs';
-import { default as PillIcon } from 'lucide/dist/esm/icons/pill.mjs';
-import { default as PlaneIcon } from 'lucide/dist/esm/icons/plane.mjs';
-import { default as PlusIcon } from 'lucide/dist/esm/icons/plus.mjs';
-import { default as ReceiptIcon } from 'lucide/dist/esm/icons/receipt.mjs';
-import { default as RepeatIcon } from 'lucide/dist/esm/icons/repeat.mjs';
-import { default as ScaleIcon } from 'lucide/dist/esm/icons/scale.mjs';
-import { default as SearchIcon } from 'lucide/dist/esm/icons/search.mjs';
-import { default as SettingsIcon } from 'lucide/dist/esm/icons/settings.mjs';
-import { default as ShapesIcon } from 'lucide/dist/esm/icons/shapes.mjs';
-import { default as Share2Icon } from 'lucide/dist/esm/icons/share2.mjs';
-import { default as ShieldCheckIcon } from 'lucide/dist/esm/icons/shield-check.mjs';
-import { default as ShirtIcon } from 'lucide/dist/esm/icons/shirt.mjs';
-import { default as ShoppingCartIcon } from 'lucide/dist/esm/icons/shopping-cart.mjs';
-import { default as SignalIcon } from 'lucide/dist/esm/icons/signal.mjs';
-import { default as SlidersHorizontalIcon } from 'lucide/dist/esm/icons/sliders-horizontal.mjs';
-import { default as SmartphoneIcon } from 'lucide/dist/esm/icons/smartphone.mjs';
-import { default as SquareParkingIcon } from 'lucide/dist/esm/icons/square-parking.mjs';
-import { default as StarIcon } from 'lucide/dist/esm/icons/star.mjs';
-import { default as TagIcon } from 'lucide/dist/esm/icons/tag.mjs';
-import { default as TargetIcon } from 'lucide/dist/esm/icons/target.mjs';
-import { default as TicketIcon } from 'lucide/dist/esm/icons/ticket.mjs';
-import { default as Trash2Icon } from 'lucide/dist/esm/icons/trash2.mjs';
-import { default as TrendingDownIcon } from 'lucide/dist/esm/icons/trending-down.mjs';
-import { default as TrendingUpIcon } from 'lucide/dist/esm/icons/trending-up.mjs';
-import { default as TypeIcon } from 'lucide/dist/esm/icons/type.mjs';
-import { default as UtensilsIcon } from 'lucide/dist/esm/icons/utensils.mjs';
-import { default as WalletIcon } from 'lucide/dist/esm/icons/wallet.mjs';
-import { default as WifiIcon } from 'lucide/dist/esm/icons/wifi.mjs';
-import { default as ZapIcon } from 'lucide/dist/esm/icons/zap.mjs';
+import { createIcons,
+  AlertTriangle as AlertTriangleIcon,
+  ArrowDownLeft as ArrowDownLeftIcon,
+  ArrowLeft as ArrowLeftIcon,
+  ArrowLeftRight as ArrowLeftRightIcon,
+  ArrowRight as ArrowRightIcon,
+  ArrowUpDown as ArrowUpDownIcon,
+  ArrowUpRight as ArrowUpRightIcon,
+  Banknote as BanknoteIcon,
+  BatteryFull as BatteryFullIcon,
+  Bell as BellIcon,
+  Bike as BikeIcon,
+  Briefcase as BriefcaseIcon,
+  Calculator as CalculatorIcon,
+  Calendar as CalendarIcon,
+  CalendarClock as CalendarClockIcon,
+  CalendarDays as CalendarDaysIcon,
+  CalendarRange as CalendarRangeIcon,
+  Car as CarIcon,
+  Check as CheckIcon,
+  ChevronDown as ChevronDownIcon,
+  ChevronLeft as ChevronLeftIcon,
+  ChevronRight as ChevronRightIcon,
+  ChevronUp as ChevronUpIcon,
+  CircleCheck as CircleCheckIcon,
+  CircleDashed as CircleDashedIcon,
+  CloudUpload as CloudUploadIcon,
+  Coffee as CoffeeIcon,
+  Coins as CoinsIcon,
+  Copy as CopyIcon,
+  CreditCard as CreditCardIcon,
+  Delete as DeleteIcon,
+  ExternalLink as ExternalLinkIcon,
+  Eye as EyeIcon,
+  EyeOff as EyeOffIcon,
+  FileDown as FileDownIcon,
+  FileText as FileTextIcon,
+  Film as FilmIcon,
+  FolderInput as FolderInputIcon,
+  Fuel as FuelIcon,
+  Gift as GiftIcon,
+  Globe as GlobeIcon,
+  GraduationCap as GraduationCapIcon,
+  HeartPulse as HeartPulseIcon,
+  HelpCircle as HelpCircleIcon,
+  History as HistoryIcon,
+  Home as HomeIcon,
+  Info as InfoIcon,
+  Landmark as LandmarkIcon,
+  Laptop as LaptopIcon,
+  LineChart as LineChartIcon,
+  Lock as LockIcon,
+  MoreVertical as MoreVerticalIcon,
+  Move as MoveIcon,
+  Palette as PaletteIcon,
+  Pencil as PencilIcon,
+  PencilLine as PencilLineIcon,
+  PieChart as PieChartIcon,
+  Pill as PillIcon,
+  Plane as PlaneIcon,
+  Plus as PlusIcon,
+  Receipt as ReceiptIcon,
+  Repeat as RepeatIcon,
+  Scale as ScaleIcon,
+  Search as SearchIcon,
+  Settings as SettingsIcon,
+  Shapes as ShapesIcon,
+  Share2 as Share2Icon,
+  ShieldCheck as ShieldCheckIcon,
+  Shirt as ShirtIcon,
+  ShoppingCart as ShoppingCartIcon,
+  Signal as SignalIcon,
+  SlidersHorizontal as SlidersHorizontalIcon,
+  Smartphone as SmartphoneIcon,
+  SquareParking as SquareParkingIcon,
+  Star as StarIcon,
+  Tag as TagIcon,
+  Target as TargetIcon,
+  Ticket as TicketIcon,
+  Trash2 as Trash2Icon,
+  TrendingDown as TrendingDownIcon,
+  TrendingUp as TrendingUpIcon,
+  Type as TypeIcon,
+  Utensils as UtensilsIcon,
+  Wallet as WalletIcon,
+  Wifi as WifiIcon,
+  Zap as ZapIcon,
+} from 'lucide';
 
 const iconMap = {
   'alert-triangle': AlertTriangleIcon,
