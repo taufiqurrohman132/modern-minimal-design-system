@@ -1116,4 +1116,12 @@ document.getElementById('app').innerHTML = groups.map(([title, phones], gi) => `
   </section>`).join('');
 
 document.querySelectorAll('.reveal').forEach((el, i) => (el.style.animationDelay = `${(i % 4) * 90}ms`));
-createIcons({ icons: iconMap, attrs: { 'stroke-width': 1.9 } });
+const toPascal = (s) =>
+  s.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join('');
+
+createIcons({
+  icons: Object.fromEntries(
+    Object.entries(iconMap).map(([name, icon]) => [toPascal(name), icon])
+  ),
+  attrs: { 'stroke-width': 1.9 },
+});
